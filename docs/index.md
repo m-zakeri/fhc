@@ -1,11 +1,18 @@
 ---
+title: خانه
 hide:
+  - navigation
   - toc
+social:
+  cards_layout_options:
+    title: تعاونی مسکن بنیاد نخبگان استان تهران
 ---
 <div class="coop-hero" markdown>
 <div class="coop-hero__wrap" markdown>
 <div markdown>
-<span class="coop-hero__eyebrow">تعاونی مسکن بنیاد نخبگان استان تهران</span>
+<span class="coop-hero__eyebrow">
+ به وبسایت تعاونی مسکن بنیاد نخبگان استان تهران خوش آمدید.
+</span>
 
 ## ساخت، تأمین و توزیع شفاف مسکن برای اعضای واجد شرایط
 
@@ -23,7 +30,7 @@ hide:
 </div>
 
 <div class="coop-notice" markdown>
-**نسخه آزمایشی:** نسخه آزمایشی وب سایت تعاونی مسکن بنیاد نخبگان استان تهران
+**توجه:** کلیه اخبار و فراخوان های تعاونی را صرفاً از طریق این وبسایت دنبال نمایید.
 </div>
 
 ## دسترسی سریع
@@ -68,11 +75,12 @@ hide:
 
 ## شاخص‌های نمونه
 <div class="coop-statbar" markdown>
-<div class="coop-stat"><strong>2000</strong><span>عضو </span></div>
-<div class="coop-stat"><strong>2</strong><span>پروژه </span></div>
-<div class="coop-stat"><strong>2000</strong><span>واحد در برنامه </span></div>
+<div class="coop-stat"><strong>800</strong><span>عضو </span></div>
+<div class="coop-stat"><strong>1</strong><span>پروژه </span></div>
+<div class="coop-stat"><strong>800</strong><span>واحد در برنامه </span></div>
 <div class="coop-stat"><strong>10٪</strong><span>پیشرفت  پروژه اصلی</span></div>
 </div>
 
-## اصول راهنما
-عدالت در بهره‌مندی، شفافیت در تصمیم‌گیری و تخصیص، رعایت قوانین بخش تعاون، حفاظت از منابع اعضا، انتخاب راهکارهای فنی و اقتصادی قابل دفاع و گزارش‌دهی منظم به مجامع، اصول پیشنهادی این پایگاه هستند.
+## اصول تعاونی
+عدالت در بهره‌مندی، شفافیت در تصمیم‌گیری و تخصیص، رعایت قوانین بخش تعاون، حفاظت از منابع اعضا، انتخاب راهکارهای فنی 
+و اقتصادی قابل دفاع و گزارش‌دهی منظم به مجامع، اصول پیشنهادی پایگاه تعاونی مسکن بنیاد نخبگان تهران است.
